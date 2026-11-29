@@ -2532,6 +2532,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [AltTab](https://github.com/lwouis/alt-tab-macos) | Description needed | Author info needed | Pricing info needed |
 | [Easy Move+Resize](https://github.com/dmarcotte/easy-move-resize) | Description needed | Author info needed | Pricing info needed |
 | [Later](https://getlater.app) | Description needed | Author info needed | Pricing info needed |
+| [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) | Restores window positions and Spaces when an external monitor is reconnected | [tumingke0](https://github.com/tumingke0) | Free, open source (GPL-3.0 License) |
 | [Layouts](https://www.maclayouts.com/) | Description needed | Author info needed | Pricing info needed |
 | [Magnet](https://apps.apple.com/us/app/magnet/id441258766?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [MaxSnap](https://noteifyapp.com/maxsnap-mac-window-manager/) | Description needed | Author info needed | Pricing info needed |
