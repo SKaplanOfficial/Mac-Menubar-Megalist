@@ -1180,7 +1180,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Ethernet Menu](https://apps.apple.com/us/app/ethernet-menu/id1549412235?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Ethernet Status](https://apps.apple.com/us/app/ethernet-status/id1186187538?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [eul](https://apps.apple.com/us/app/eul/id1537133867?mt=12) | Description needed | Author info needed | Pricing info needed |
-| [Fanny](https://fannywidget.com) | Description needed | Author info needed | Pricing info needed |
+| [Fanny](https://www.fannywidget.com) | Monitor your Mac's fan speeds and CPU and GPU temperatures from the menu bar, a floating window, and widgets | [Daniel Storm](https://github.com/DanielStormApps) | Free, open source (MIT License) |
 | [Fast.com Speedtest](https://github.com/doshprompt/fast-menubar) | Description needed | Author info needed | Pricing info needed |
 | [Floodtide](https://bhopstudio.com/floodtide) | Checks installed apps for updates, shows the waiting count in the menu bar and installs them together; can run menu bar only | [bhopstudio](https://bhopstudio.com) | Free to scan, £10.99 one-time to install |
 | [Free Space Display](https://blinkshow0i.wixsite.com/my-site) | Description needed | Author info needed | Pricing info needed |
