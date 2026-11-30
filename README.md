@@ -2588,6 +2588,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [IPFS Desktop](https://gitlab.com/ajesse11x/ipfs-desktop) | Description needed | Author info needed | Pricing info needed |
 | [JazzUp](https://www.irradiatedsoftware.com/labs/) | Description needed | Author info needed | Pricing info needed |
 | [KeyBell](https://alexdenk.eu/mywork/keybell.html) | Description needed | Author info needed | Pricing info needed |
+| [Keybit](https://www.trykeybit.com) | Plays mechanical keyboard sounds as you type in any app, with four sound palettes | [Keybit](https://www.trykeybit.com) | $4.99 one-time purchase (requires macOS 14+) |
 | [KeyClicker](https://wangchujiang.com/key-clicker/) | Description needed | [jaywcjlove (小弟调调)](https://wangchujiang.com) | Pricing info needed |
 | [Keydings](https://github.com/jsyang/keydings) | Description needed | Author info needed | Pricing info needed |
 | [Kwack](https://apps.apple.com/us/app/kwack/id6743252409?mt=12) | Quacks when you type | [Rhett Owen](https://www.rhett.info/) | Free |
