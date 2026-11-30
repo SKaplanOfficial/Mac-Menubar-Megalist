@@ -633,6 +633,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | --- | --- | --- | --- |
 | [Activity Logger](https://github.com/mazgi/activity-logger) | Description needed | Author info needed | Pricing info needed |
 | [Keyboard Activity Tracker](https://github.com/aasimk2000/keyboardActivityTracker) | Description needed | Author info needed | Pricing info needed |
+| [Off Grid AI Pro](https://getoffgridai.co/pro/) | Saves your screen as a private, searchable memory on your Mac, with menu bar controls to pause or resume capture; nothing leaves the device | [Off Grid AI](https://getoffgridai.co) | Paid (one-time or monthly), closed source; runs inside the free Off Grid AI Desktop app (AGPL-3.0) |
 | [RescueTime](https://www.rescuetime.com) | Description needed | Author info needed | Pricing info needed |
 | [SelfControl](https://selfcontrolapp.com) | Description needed | Author info needed | Pricing info needed |
 
