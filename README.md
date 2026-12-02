@@ -2089,6 +2089,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Instant Audio Switcher](https://apps.apple.com/us/app/instant-audio-switcher/id1547135481?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [InVisible](http://www.northernspysoftware.com/software/invisible) | Description needed | Author info needed | Pricing info needed |
 | [Keyboard Switcheroo](https://apps.apple.com/us/app/keyboard-switcheroo/id1630573891?mt=12) | Description needed | Author info needed | Pricing info needed |
+| [KeyFlag](https://github.com/kurtcz/KeyFlag) | Shows the current keyboard layout as a flag, waving flag or coat of arms, and can remember the layout for each app | [kurtcz](https://github.com/kurtcz) | Free, open source |
 | [Light Shades](https://apps.apple.com/us/app/light-shades/id1575472001?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [LightsOut](https://github.com/AlonX2/LightsOut) | Description needed | Author info needed | Pricing info needed |
 | [LinkLiar](https://github.com/halo/LinkLiar) | Description needed | Author info needed | Pricing info needed |
