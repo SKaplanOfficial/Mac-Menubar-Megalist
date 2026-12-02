@@ -842,6 +842,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Isolator](https://www.willmore.eu/software/isolator/) | Description needed | Author info needed | Pricing info needed |
 | [KeepOff](https://github.com/s3cr3tmyth/KeepOff) | Description needed | Author info needed | Pricing info needed |
 | [Monocle](https://monocle.heyiam.dk) | Description needed | [Dominik Kandravý](https://www.heyiam.dk) | 7-day free trial, then $4 one-time purchase |
+| [Veil](https://yorben.me/veil/) | Freezes the whole screen over, except the one or two apps you're working in | [Yorben Vander Sleyen](https://yorben.me/) | Free, open source (MIT License) |
 
 ### Task Management
 
