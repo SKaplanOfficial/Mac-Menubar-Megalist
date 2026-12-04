@@ -304,7 +304,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Dropa](https://apps.apple.com/us/app/dropa/id1362416136?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Limpet](https://alexgoff.gumroad.com/l/limpet) | Description needed | Author info needed | Pricing info needed |
 | [Quick Copy](https://apps.apple.com/us/app/quick-copy-searchable-snippets/id1456519049?mt=12) | Description needed | Author info needed | Pricing info needed |
-| [Slashtype](https://slashtype.founden.co/?utm_source=megalist) | Type a keyword such as /sig in any app to insert a text snippet, synced from one cloud library to every Mac | O-mega Enterprise, Inc. | Free tier with 20 snippets on 1 Mac, $3/month or $24/year for unlimited snippets on 5 Macs |
+| [Slashtype](https://slashtype.co/?utm_source=megalist) | Type a keyword such as /sig in any app to insert a text snippet, synced from one cloud library to every Mac | O-mega Enterprise, Inc. | Free tier with 20 snippets on 1 Mac, $3/month or $24/year for unlimited snippets on 5 Macs |
 | [snippets](https://github.com/adeebshihadeh/snippets) | Description needed | Author info needed | Pricing info needed |
 | [Snippets Library](https://apps.apple.com/us/app/snippets-library/id1585687204?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [SnipperApp 3](https://snipperapp.com) | Code snippet manager accessible for AI via MCP | [Andrey Teologov](https://teologov.com/) | 7-day free trial, then $29.99 one-time purchase |
