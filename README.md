@@ -206,6 +206,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Dyet](https://inchman.gumroad.com/l/Dyet) | Color your folder icons Automatiaclly | [INCHMAN](https://asiafu.com/) | Free |
 | [EyeSpy Mouse Eyes](https://apps.apple.com/us/app/eyespy-mouse-eyes/id6504020324?mt=12) | Animated eyes that follow you cursor | [Ori Roniger](https://roniger.co.il) | Free |
 | [Fairy Lights](https://github.com/chippokiddo/fairylights) | Decorative lights for macOS | [chippokiddo](https://github.com/chippokiddo) | Free, open source |
+| [Frostline](https://github.com/Yvsleyen00941/Frostline) | Snow that piles up on your windows, and a little red plow that clears it | [Yorben Vander Sleyen](https://yorben.me/) | Free, open source (MIT License) |
 | [GlowLight](https://apps.apple.com/us/app/glowlight-ambient-light-bar/id6756016258?mt=12) | An ambient light bar at the top edge of your screen | [Kolee](https://kolee.kr) | Free tier with 3 themes + 2 waveform styles, $2.99 one-time payment for premium bundle (additional 6 themes + 9 waveform styles) |
 | [Googly Eyes](https://sindresorhus.com/googly-eyes#non-app-store-version) | Watchful eyes in your menu bar | [Sindre Sorhus](https://sindresorhus.com) | Free |
 | [Last thing](https://github.com/davideagostini/last_thing) | Put one task in your menu bar | [Davide Agostini](https://github.com/davideagostini) | Free, open source |
