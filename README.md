@@ -1406,6 +1406,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | --- | --- | --- | --- |
 | [Peek](https://mattspear.gumroad.com/l/peekapp) | Description needed | Author info needed | Pricing info needed |
 | [Usage HUD](https://hud.thaliabloom.com) | One menu-bar meter for Codex, Claude, Gemini, Grok and local models, with a confidence label on every number | [Bloom Web Services](https://thaliabloom.com) | Free, [open source](https://github.com/Thalia-Bloom/usage-hud) (MIT License) |
+| [Usagebar](https://bullfighterstudio.com/usagebar) | Shows Claude Code, Codex, Cursor and other AI coding usage limits and reset times in the menu bar | [Humberto Prado](https://github.com/betoxf) | Free, [open source](https://github.com/betoxf/Usagebar) (MIT License) |
 
 #### AI Agents & AI Harnesses
 
