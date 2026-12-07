@@ -1435,6 +1435,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | --- | --- | --- | --- |
 | [AI Dictation](https://aidictation.com) | Voice-to-text from the menu bar with offline recognition on supported devices and optional cloud transcription and cleanup | [Writingmate](https://github.com/writingmate) | Free tier, MIT-licensed native client source |
 | [echo99](https://www.echo99.app/) | Records calls with microphone and system audio as separate tracks, then transcribes and labels speakers on-device | [Tomas Zeman](https://github.com/ertra) | Free (requires macOS 14.4+) |
+| [Plainsay](https://plainsay.app) | Native Swift/AppKit menu bar dictation for Apple silicon Macs with on-device WhisperKit or FluidAudio Parakeet transcription and optional Cloud mode | [Konrad Sierzputowski](https://github.com/conrader) | Free, open source (MIT) Local mode; optional Cloud (US$4/month or US$40/year, VAT included); macOS 14+ |
 
 ### Backups
 
