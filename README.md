@@ -1427,7 +1427,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | --- | --- | --- | --- |
 | [Dipper - Audio Capture](https://apps.apple.com/us/app/dipper-audio-capture/id6450242673?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [eqMac](https://eqmac.app) | Description needed | Author info needed | Pricing info needed |
-| [Fader](https://github.com/pantafive/fader) | Switches the audio output device, sets volume and output device per app, and plays audio to several devices at once, from the menu bar | [pantafive](https://github.com/pantafive) | Free, open source (MIT License) |
+| [Fader](https://github.com/pantafive/fader) | Switches the output device, connects Bluetooth headphones, sets volume and mute per app, sends an app to chosen outputs and plays to several devices at once; no virtual audio driver | [pantafive](https://github.com/pantafive) | Free, open source (MIT License) |
 | [Headphone Control](https://apps.apple.com/app/id6833635897) | Control Sony WH-1000XM5 ANC, ambient sound, EQ, battery and Mac/iPhone audio switching from the menu bar (macOS 14+, Mac App Store) | [Rüzgar Kurt](https://kulaklikkontrol.github.io/) | Free |
 
 #### Speech & Transcription
