@@ -839,6 +839,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Heads Down](https://github.com/EconoBen/headsdown) | Description needed | Author info needed | Pricing info needed |
 | [Hocus Focus](https://www.macupdate.com/app/mac/52933/hocus-focus) | Description needed | Author info needed | Pricing info needed |
 | [HokusFokus](https://apps.apple.com/us/app/hokusfokus/id1659087771?mt=12) | Description needed | Author info needed | Pricing info needed |
+| [Hup](https://github.com/Yvsleyen00941/Hup) | Study buddy that climbs onto your browser when TikTok, Instagram or Shorts is in front, and closes the tab if you keep scrolling | [Yorben Vander Sleyen](https://github.com/Yvsleyen00941) | Free, open source (MIT License) |
 | [Isolator](https://www.willmore.eu/software/isolator/) | Description needed | Author info needed | Pricing info needed |
 | [KeepOff](https://github.com/s3cr3tmyth/KeepOff) | Description needed | Author info needed | Pricing info needed |
 | [Monocle](https://monocle.heyiam.dk) | Description needed | [Dominik Kandravý](https://www.heyiam.dk) | 7-day free trial, then $4 one-time purchase |
