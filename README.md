@@ -2222,6 +2222,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 
 | Name | Description | Creator | Notes |
 | --- | --- | --- | --- |
+| [Ploppo](https://ploppo.app) | Plays real recordings of mechanical keyboards while you type, with 10 sound packs, volume and strength from the menu bar, and quiet during calls | [Pavle Lučić](https://www.linkedin.com/in/pavle-lucic) | Paid, $7.99 one-time with a 7-day free trial |
 | [QuickSound](https://github.com/tdimeco/QuickSound) | Description needed | Author info needed | Pricing info needed |
 
 ### Stocks
