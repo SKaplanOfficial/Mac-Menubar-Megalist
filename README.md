@@ -1399,7 +1399,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Qwen4Mac](https://github.com/andreaturchet/Qwen4Mac) | Description needed | Author info needed | Pricing info needed |
 | [Shello.ai](https://apps.apple.com/us/app/shello-ai-desktop/id1666622039?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [ShotSolve](https://shotsolve.com) | Description needed | Author info needed | Pricing info needed |
-| [Wishbar](https://wishbar.app) | Type what you want in plain English and your own AI (ChatGPT through Codex, or Claude) builds it as a live menu bar widget | Suvegasoft Limited | 7-day free trial, then $29 one-time purchase ($10 off, normally $39) |
+| [Wishbar](https://wishbar.app) | Type what you want in plain English and your own AI (ChatGPT through Codex, or Claude) builds it as a live menu bar widget | Suvegasoft Limited | 7-day free trial, then $29 one-time purchase |
 
 #### AI API Usage
 
