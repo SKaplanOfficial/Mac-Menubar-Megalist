@@ -1404,6 +1404,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 
 | Name | Description | Creator | Notes |
 | --- | --- | --- | --- |
+| [Agent Cat](https://agentcat.app/en) | Shows token and model usage, remaining limits, and reset times for Claude Code, Codex, OpenCode, Gemini CLI, Grok, and Kimi Code from read-only local logs. | [Trappist](https://trappist.app) | Free |
 | [Peek](https://mattspear.gumroad.com/l/peekapp) | Description needed | Author info needed | Pricing info needed |
 | [Usage HUD](https://hud.thaliabloom.com) | One menu-bar meter for Codex, Claude, Gemini, Grok and local models, with a confidence label on every number | [Bloom Web Services](https://thaliabloom.com) | Free, [open source](https://github.com/Thalia-Bloom/usage-hud) (MIT License) |
 
