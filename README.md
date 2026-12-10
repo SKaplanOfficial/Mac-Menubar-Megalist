@@ -2171,6 +2171,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [OLW - Open Link With](https://apps.apple.com/us/app/olw-open-link-with/id1529988877?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Open Link Pro](https://apps.apple.com/us/app/open-link-pro-browser-picker/id1530712347?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Openly](https://apps.apple.com/us/app/openly-a-link-browser-picker/id1570349123) | Description needed | Author info needed | Pricing info needed |
+| [Reroute](https://reroute.korchasa.dev/) | Makes itself the default browser and opens each link in the browser your per-site rule names | [korchasa](https://github.com/korchasa) | Paid ($1.99 one-time), Mac App Store |
 | [Velja](https://sindresorhus.com/velja) | Description needed | Author info needed | Pricing info needed |
 
 #### Caffeinators
