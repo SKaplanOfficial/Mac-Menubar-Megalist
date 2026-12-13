@@ -1251,6 +1251,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [PowerHungry](https://www.louisdassy.dev/PowerHungry) | Displays AC adapter power and remaining battery time | [Louis Dassy](https://www.louisdassy.dev) | Free |
 | [Power On Time](https://apps.apple.com/us/app/power-on-time/id1134653998?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Public IP](https://apps.apple.com/us/app/public-ip/id6449373983?mt=12) | Description needed | Author info needed | Pricing info needed |
+| [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) | Animates your own pet in the menu bar as CPU load changes and shows GPU, RAM, and swap usage | [aliaksandryasiukatsis](https://github.com/aliaksandryasiukatsis) | Free, open source (GPL-3.0 License) |
 | [RAM-Monitor](https://github.com/tariq-c-dev/RAM-Monitor) | Description needed | Author info needed | Pricing info needed |
 | [Razer Battery Menu Bar](https://github.com/AlexPerathoner/razer-battery-menu-bar-macos) | Description needed | Author info needed | Pricing info needed |
 | [RunCat](https://apps.apple.com/us/app/runcat/id1429033973?mt=12) | Description needed | Author info needed | Pricing info needed |
