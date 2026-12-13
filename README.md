@@ -1792,6 +1792,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [ScreenToLayers](https://apps.apple.com/us/app/screentolayers/id1077317077?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Screeny](https://apps.apple.com/us/app/screeny/id440991524?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Shotput](https://github.com/amussey/shotput/) | Description needed | Author info needed | Pricing info needed |
+| [SnapApp](https://snapapp.im/) | Snipping tool in the menu bar: capture part of the screen and mark it up with arrows, boxes, text and highlights (blur, numbered steps and copying text are in Pro) | SnapApp | Free; Pro from $1.99/month or $19.99 once |
 | [Snapbar](https://github.com/stakes/Snapbar) | Description needed | Author info needed | Pricing info needed |
 | [Snip](https://apps.apple.com/us/app/snip/id512505421?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [SRecorder](https://apps.apple.com/us/app/srecorder-screen-recorder/id1583687016?mt=12) | Description needed | Author info needed | Pricing info needed |
