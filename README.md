@@ -1946,6 +1946,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Barbee - Hide Menu Bar Items](https://apps.apple.com/us/app/barbee-hide-menu-bar-items/id1548711022?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Barbly](https://github.com/luke-clifton/barbly) | Description needed | Author info needed | Pricing info needed |
 | [Barsoom](https://www.seense.com/barsoom/) | Description needed | Author info needed | Pricing info needed |
+| [Clean Bar](https://www.cleanbar.io) | Hides menu bar icons behind one chevron and brings them back in a click; works on macOS 26 and 27 without Screen Recording | [Anton Martynenko](https://www.cleanbar.io) | $16.99 one-time, 14-day free trial |
 | [DockX](https://dockx.app) | Description needed | Author info needed | Pricing info needed |
 | [Doorman](https://doorman.level3studios.net) | Description needed | Author info needed | Pricing info needed |
 | [Dozer](https://github.com/Mortennn/Dozer) | Description needed | Author info needed | Pricing info needed |
