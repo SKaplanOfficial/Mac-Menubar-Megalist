@@ -834,6 +834,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 
 | Name | Description | Creator | Notes |
 | --- | --- | --- | --- |
+| [Cockpit](https://yorben.me/cockpit/) | Daily dashboard whose menu bar light turns on when a mail or message needs a reply; the panel lists them, controls the music and opens the full day view with your calendar and Notion tasks around a 24-hour dial | [Yorben Vander Sleyen](https://github.com/Yvsleyen00941) | Free (also for Windows) |
 | [Focus](https://heyfocus.com) | Description needed | Author info needed | Pricing info needed |
 | [FocusBar](https://apps.apple.com/us/app/focusbar/id443439127?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Heads Down](https://github.com/EconoBen/headsdown) | Description needed | Author info needed | Pricing info needed |
