@@ -2242,6 +2242,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Stock Ticker](https://apps.apple.com/us/app/stock-ticker/id1502923895?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [StockTrackr](https://apps.apple.com/us/app/stocktrackr/id1457916567?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [StonksBar](https://apps.apple.com/us/app/stonksbar/id6670620027?mt=12) | Description needed | Author info needed | Pricing info needed |
+| [Tape](https://github.com/Yvsleyen00941/Tape) | Stock and crypto ticker that sits in the empty corner beside the Dock, one symbol at a time in the logo's colour | [Yorben Vander Sleyen](https://github.com/Yvsleyen00941) | Free, open source (MIT License) |
 | [TickBar](https://apps.apple.com/us/app/tickbar/id1666870677?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Uptick](https://apps.apple.com/us/app/uptick-stock-ticker/id1513828695?mt=12) | Description needed | Author info needed | Pricing info needed |
 
