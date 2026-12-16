@@ -624,6 +624,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Slack Status Bar](https://github.com/ericwb/slack-status-bar/) | Description needed | Author info needed | Pricing info needed |
 | [Slack Status Icon](https://github.com/strayge/slack_status_icon) | Description needed | Author info needed | Pricing info needed |
 | [Slapp](https://github.com/shersch/slapp) | Description needed | Author info needed | Pricing info needed |
+| [Slot](https://github.com/xiray/slot) | Opens a customizable grid of reusable text snippets via a global shortcut and inserts the selected text into the active app | [xiray](https://github.com/xiray) | Free, open source (MIT License) |
 | [TypeCue](https://typecue.app) | Types a prepared script into any app, one hotkey press per line, as real keystrokes at a human pace | [Alex Polonsky](https://alexpolonsky.com) | Free, open source |
 | [Workday](https://github.com/becurrie/workday) | Description needed | Author info needed | Pricing info needed |
 
