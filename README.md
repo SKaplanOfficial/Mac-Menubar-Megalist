@@ -410,6 +410,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Glancify](https://github.com/suchtomwow/glancify) | Spotify playback indicator | [Thomas Carey](https://thomascarey.party/) | Free, open source (MIT License), last updated 2018-02-07 |
 | [Jukebox](https://www.jaysce.dev/projects/jukebox) | Display the current track of Apple Music or Spotify, view the album artwork, & control playback | [Sasindu Jayasinghe](https://www.jaysce.dev/) | Free, open source (MIT License) |
 | [Lofi Player](https://github.com/jenslys/lofi-player) | A tiny, minimalist music player for lofi beats | [Jens Lystad](https://jenslystad.com/) | Free, open source (MIT License) |
+| [LofiHood](https://lofihood.com/) | Lofi music player with painted scenes; add rain, vinyl, candle or wind sounds under the music and start a focus session | [Duy Bui](https://khanhduy.com/) | Free to try, optional one-time Pro purchase |
 | [Looking Glass for Spotify](https://apps.apple.com/us/app/looking-glass-for-spotify/id1629207903?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Looking Glass - Music Remote](https://apps.apple.com/us/app/looking-glass-music-remote/id1602004436) | Description needed | Author info needed | Pricing info needed |
 | [Lyric Fever](https://lyricfever.com) | View Apple Music and Spotify lyrics in the menu bar | [Avi Wadhwa](https://aviwadhwa.com/) | Free, open source (MIT License) |
