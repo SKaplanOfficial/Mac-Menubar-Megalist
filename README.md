@@ -1965,6 +1965,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 
 | Name | Description | Creator | Notes |
 | --- | --- | --- | --- |
+| [CafeSignal](https://cafesignal.com/) | Checks whether café and guest Wi-Fi really works, spots captive sign-in pages, ranks nearby open networks and helps fill routine visitor sign-in forms | [Duy Bui](https://khanhduy.com/) | Free |
 | [Holeberry](https://github.com/pedrovieira/Holeberry) | Monitor and control your Pi-hole instances from the menu bar | [Pedro Vieira](https://pedrovieira.me/) | Free, open source |
 | [IPInfo](https://github.com/bentettmar/ipinfo) | Description needed | Author info needed | Pricing info needed |
 | [IPMenu](https://github.com/disrvptor/IPMenu) | Description needed | Author info needed | Pricing info needed |
