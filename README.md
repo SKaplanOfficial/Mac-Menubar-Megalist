@@ -1959,6 +1959,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Piksy](https://apps.apple.com/us/app/piksy/id6741357895?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [SketchyBar](https://github.com/FelixKratz/SketchyBar) | Description needed | Author info needed | Pricing info needed |
 | [Spaced](https://sindresorhus.com/spaced) | Description needed | Author info needed | Pricing info needed |
+| [Topside](https://topside.aidenlim.com) | Menu bar manager for macOS 27 that tucks rarely used icons into a row under the menu bar | Aiden Lim | 14-day free trial, then $12 one-time ($9 launch price) |
 | [Vanilla](https://matthewpalmer.net/vanilla/) | Description needed | Author info needed | Pricing info needed |
 
 ### Networking / IT
