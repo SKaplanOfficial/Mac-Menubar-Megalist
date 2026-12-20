@@ -1068,6 +1068,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Fabit](https://apps.apple.com/us/app/fabit-focus-habit-timer/id1402938906?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Focus, commit](https://apps.apple.com/us/app/focus-commit-pomodoro-timer/id1488575394) | Description needed | Author info needed | Pricing info needed |
 | [Harvest](https://www.getharvest.com/integrations) | Description needed | Author info needed | Pricing info needed |
+| [HourSlate](https://clydetools.com/hourslate/) | Offline macOS menu bar time tracker with Harvest CSV import and native PDF invoicing | [Clyde Labs](https://clydetools.com) | Free tier (2 PDFs), $19 one-time purchase (+ applicable tax) |
 | [iLove Time Drain](https://apps.apple.com/us/app/ilove-time-drain/id742114953?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [KimaiBar](https://apps.apple.com/us/app/kimaibar/id1630718030?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Kronos Time Tracker](https://apps.apple.com/us/app/kronos-time-tracker/id1069739356?mt=12) | Description needed | Author info needed | Pricing info needed |
@@ -1997,6 +1998,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 
 | Name | Description | Creator | Notes |
 | --- | --- | --- | --- |
+| [Curtain](https://clydetools.com) | Dim or blackout sensitive macOS windows during screen shares without Screen Recording permission | [Clyde Labs](https://clydetools.com) | Free demo, $19 one-time purchase (+ applicable tax) |
 | [iBlurred](https://apps.apple.com/us/app/iblurred/id1667815215?mt=12) | Description needed | Author info needed | Pricing info needed |
 
 ### QR
