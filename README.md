@@ -626,6 +626,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Slapp](https://github.com/shersch/slapp) | Description needed | Author info needed | Pricing info needed |
 | [TypeCue](https://typecue.app) | Types a prepared script into any app, one hotkey press per line, as real keystrokes at a human pace | [Alex Polonsky](https://alexpolonsky.com) | Free, open source |
 | [Workday](https://github.com/becurrie/workday) | Description needed | Author info needed | Pricing info needed |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - |
 
 ### Activity Tracking
 
