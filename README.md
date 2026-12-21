@@ -927,7 +927,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Flexible Timers](https://apps.apple.com/us/app/flexible-timers/id1296620733?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Floating Clock](https://apps.apple.com/us/app/floating-clock-timer-stopwatch/id1545752052) | Description needed | Author info needed | Pricing info needed |
 | [Flow](https://apps.apple.com/us/app/flow-focus-pomodoro-timer/id1423210932) | Description needed | Author info needed | Pricing info needed |
-| [Foca](https://apps.apple.com/us/app/pomodoro-timer-foca/id1526204217) | Description needed | Author info needed | Pricing info needed |
+| [Foca](https://apps.apple.com/us/app/pomodoro-timer-foca/id1526204217) | Pomodoro timer with ambient sounds for focus and guided stretch breaks | [Foca Studio](https://foca.work/) | Free with optional Plus upgrade (monthly, yearly, or one-time Lifetime) |
 | [focus](https://apps.apple.com/us/app/focus-work-and-study-timer/id1602415401) | Description needed | Author info needed | Pricing info needed |
 | [Focus](https://apps.apple.com/us/app/focus-pomodoro-focus-timer/id1554411065?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Focus City](https://apps.apple.com/us/app/focus-city-pomodoro-timer/id1468463467?mt=12) | Description needed | Author info needed | Pricing info needed |
