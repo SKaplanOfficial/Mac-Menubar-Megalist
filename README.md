@@ -1435,6 +1435,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | --- | --- | --- | --- |
 | [AI Dictation](https://aidictation.com) | Voice-to-text from the menu bar with offline recognition on supported devices and optional cloud transcription and cleanup | [Writingmate](https://github.com/writingmate) | Free tier, MIT-licensed native client source |
 | [echo99](https://www.echo99.app/) | Records calls with microphone and system audio as separate tracks, then transcribes and labels speakers on-device | [Tomas Zeman](https://github.com/ertra) | Free (requires macOS 14.4+) |
+| [shepetal](https://shepetal.app) | Hold a key, talk, and the text goes where the cursor is in any app. Also takes meeting notes. Speech recognition runs on the Mac | [BackAnt, Inc.](https://shepetal.app/press) | 30-day free trial without a card, then €24 one-time purchase or €2/month (requires Apple silicon and macOS 14.4+) |
 
 ### Backups
 
