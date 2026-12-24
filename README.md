@@ -1435,6 +1435,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | --- | --- | --- | --- |
 | [AI Dictation](https://aidictation.com) | Voice-to-text from the menu bar with offline recognition on supported devices and optional cloud transcription and cleanup | [Writingmate](https://github.com/writingmate) | Free tier, MIT-licensed native client source |
 | [echo99](https://www.echo99.app/) | Records calls with microphone and system audio as separate tracks, then transcribes and labels speakers on-device | [Tomas Zeman](https://github.com/ertra) | Free (requires macOS 14.4+) |
+| [Mouthtype](https://mouthtype.app) | Push-to-talk dictation with on-device recognition | [CodesWhat](https://github.com/CodesWhat) | Free, open source (GPL-3.0 License) |
 
 ### Backups
 
@@ -2185,6 +2186,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Chai](https://github.com/lvillani/chai) | Description needed | Author info needed | Pricing info needed |
 | [Coffee Bar](https://github.com/timothypholmes/CoffeeBar) | Description needed | Author info needed | Pricing info needed |
 | [Coffee Buzz](https://apps.apple.com/us/app/coffee-buzz/id1099454186?mt=12) | Description needed | Author info needed | Pricing info needed |
+| [Dilated](https://dilated.app) | Keeps your Mac awake with timers, triggers and a CLI | [CodesWhat](https://github.com/CodesWhat) | Free, open source (MIT License) |
 | [Display Sleep: Screen Control](https://apps.apple.com/us/app/display-sleep-screen-control/id1615008042?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Espresso](https://github.com/raphaelhanneken/espresso) | Description needed | Author info needed | Pricing info needed |
 | [HalfCaff](https://github.com/dougn/HalfCaff/) | Description needed | Author info needed | Pricing info needed |
