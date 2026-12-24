@@ -1969,6 +1969,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [IPInfo](https://github.com/bentettmar/ipinfo) | Description needed | Author info needed | Pricing info needed |
 | [IPMenu](https://github.com/disrvptor/IPMenu) | Description needed | Author info needed | Pricing info needed |
 | [Network Interface Menubar](https://github.com/g-k/network-interface-menubar) | Description needed | Author info needed | Pricing info needed |
+| [Pingometer](https://github.com/ymatuhin/swiftbar-pingometer) | Monitor network stability in the menu bar with live RTT, latency spikes graph, jitter, and packet loss (SwiftBar plugin) | [Yury Matuhin](https://ymatuhin.ru/) | Free, open source |
 
 ### Organization
 
