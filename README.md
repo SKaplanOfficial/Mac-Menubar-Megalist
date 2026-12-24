@@ -2185,6 +2185,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Chai](https://github.com/lvillani/chai) | Description needed | Author info needed | Pricing info needed |
 | [Coffee Bar](https://github.com/timothypholmes/CoffeeBar) | Description needed | Author info needed | Pricing info needed |
 | [Coffee Buzz](https://apps.apple.com/us/app/coffee-buzz/id1099454186?mt=12) | Description needed | Author info needed | Pricing info needed |
+| [Dilated](https://dilated.app) | Keeps your Mac awake with timers, triggers and a CLI | [CodesWhat](https://github.com/CodesWhat) | Free, open source (MIT License) |
 | [Display Sleep: Screen Control](https://apps.apple.com/us/app/display-sleep-screen-control/id1615008042?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Espresso](https://github.com/raphaelhanneken/espresso) | Description needed | Author info needed | Pricing info needed |
 | [HalfCaff](https://github.com/dougn/HalfCaff/) | Description needed | Author info needed | Pricing info needed |
