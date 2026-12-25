@@ -2222,6 +2222,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 
 | Name | Description | Creator | Notes |
 | --- | --- | --- | --- |
+| [Ploppo](https://ploppo.app) | Plays sounds as you type, with 43 packs, menu bar volume controls and optional muting during calls | [Pavle Lučić](https://www.linkedin.com/in/pavle-lucic) | Paid, $7.99 one-time with a 7-day free trial |
 | [QuickSound](https://github.com/tdimeco/QuickSound) | Description needed | Author info needed | Pricing info needed |
 
 ### Stocks
