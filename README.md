@@ -2191,6 +2191,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [InsomniaX](https://insomniax.en.softonic.com/mac) | Description needed | Author info needed | Pricing info needed |
 | [Jiggler](http://www.sticksoftware.com/software/Jiggler.html) | Description needed | Author info needed | Pricing info needed |
 | [KeepingYouAwake](https://keepingyouawake.app) | Description needed | Author info needed | Pricing info needed |
+| [MacAwake](https://macawake.cc) | Menu bar app that keeps the Mac awake while a local coding agent (Claude Code, Codex) runs, and with the lid closed on the Pro tier | [MacAwake Team](https://macawake.cc) | Free tier, then Pro US$9.90/year or US$19.90 lifetime with a seven-day trial |
 | [McAwake](https://github.com/taufiqxr/McAwake) | Keep your Mac awake even with the lid closed, no external display needed | [taufiqxr](https://github.com/taufiqxr) | Free, open source |
 | [NeSleep](https://vishalroygeek.gumroad.com/l/nesleep) | Description needed | Author info needed | Pricing info needed |
 | [NoSleep](https://github.com/integralpro/nosleep) | Description needed | Author info needed | Pricing info needed |
