@@ -2131,6 +2131,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Scrolln](https://github.com/lucaArchidiacono/Scrolln) | Description needed | Author info needed | Pricing info needed |
 | [Scrollswitcher](https://github.com/bagrii/Scrollswitcher) | Description needed | Author info needed | Pricing info needed |
 | [Scrollume](https://apps.apple.com/us/app/scrollume/id1056964838?mt=12) | Description needed | Author info needed | Pricing info needed |
+| [Selkie](https://github.com/Yvsleyen00941/Selkie) | Turns the edges of the trackpad into volume and brightness sliders while you hold a key | [Yorben Vander Sleyen](https://yorben.me/) | Free, open source (MIT License) |
 | [Shifty](https://shifty.natethompson.io/en/) | Description needed | Author info needed | Pricing info needed |
 | [Signal Shifter](https://apps.apple.com/us/app/signal-shifter/id6446061552?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Siliv](https://github.com/PaulShiLi/Siliv) | Utility to adjust Apple Silicon GPU VRAM allocation | [Paul Li](https://github.com/PaulShiLi) | Free, open source |
