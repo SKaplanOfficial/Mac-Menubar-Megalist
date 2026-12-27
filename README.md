@@ -1412,6 +1412,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | Name | Description | Creator | Notes |
 | --- | --- | --- | --- |
 | [Actvt](https://actvt.io) | Monitors your Mac and the AI coding agents on it, with searchable Claude Code and Codex session history, cost and token analytics, and an embedded MCP server | [Oye Collective](https://oyecollective.com) | Free tier, then $9.99 one-time or $7.99/mo billed annually |
+| [Kith](https://github.com/connorhriley/kith) | Native Swift menu bar control plane and local Go daemon for running parallel coding agents (Claude Code, Cursor, Codex, and other MCP clients) on one repo, showing active sessions, file locks, worktrees, handoffs, and conflict notifications | [Connor Riley](https://github.com/connorhriley) | Free, open source (MIT) |
 | [MenubarCC](https://github.com/ksterx/MenubarCC) | Menu bar crab that shows your Claude Code sessions at a glance: walking while Claude works, bouncing when it needs you | [Kosuke Ishikawa](https://ksterx.me/) | Free, open source |
 | [Notch So Good](https://github.com/deepshal99/notch-so-good) | Peek, a tiny 3D character, lives in your MacBook's notch and watches Claude Code and Codex, with approvals, replies and usage limits right in the notch | [Deepak Maurya](https://github.com/deepshal99) | Free, open source |
 
