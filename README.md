@@ -1705,6 +1705,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Alchemy](https://dawnlabs.github.io/alchemy/) | Convert and merge files from the menu bar | [Dawn Labs](https://dawnlabs.github.io/) | Free, open source |
 | [App for Pixabay](https://basilsalad.com/os-x/app-pixabay/?utm_campaign=MacUpdate_Pixabay&utm_source=MacUpdate&utm_medium=catalog&utm_content=StackMenu&utm_term=ProductURL) | Description needed | Author info needed | Pricing info needed |
 | [Bunny - Menubar Gallery](https://apps.apple.com/us/app/bunny-menubar-gallery/id6737684816?mt=12) | Description needed | Author info needed | Pricing info needed |
+| [Circularity](https://circularity.pages.dev/) | Convert, compress and resize files by dropping them on a wheel that opens while you drag | [kunal12krishna](https://github.com/kunal12krishna) | Free, open source (MIT License) |
 | [Clop](https://lowtechguys.com/clop/) | Description needed | Author info needed | Pricing info needed |
 | [Clotski](https://inchman.gumroad.com/l/Clotski) | Description needed | Author info needed | Pricing info needed |
 | [Dropbox Capture](https://www.dropbox.com/features/content-collaboration/screen-recorder) | Description needed | Author info needed | Pricing info needed |
