@@ -1406,6 +1406,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | --- | --- | --- | --- |
 | [Peek](https://mattspear.gumroad.com/l/peekapp) | Description needed | Author info needed | Pricing info needed |
 | [Usage HUD](https://hud.thaliabloom.com) | One menu-bar meter for Codex, Claude, Gemini, Grok and local models, with a confidence label on every number | [Bloom Web Services](https://thaliabloom.com) | Free, [open source](https://github.com/Thalia-Bloom/usage-hud) (MIT License) |
+| [UsageBeacon](https://github.com/David-Cohen974/usage-beacon) | Native macOS menu bar app that tracks Claude, Codex and Cursor usage budgets as remaining percentages, with reset windows, notifications and a floating HUD | [David Cohen](https://github.com/David-Cohen974) | Free, open source (MIT License) |
 
 #### AI Agents & AI Harnesses
 
