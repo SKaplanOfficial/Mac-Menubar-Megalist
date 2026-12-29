@@ -1501,6 +1501,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [FastClip](https://apps.apple.com/us/app/fastclip-snippets-editor/id1476085650) | Description needed | Author info needed | Pricing info needed |
 | [Favorite Text](https://www.greenworldsoft.com/favorite-text-help.php) | Description needed | Author info needed | Pricing info needed |
 | [Flycut](https://apps.apple.com/us/app/flycut-clipboard-manager/id442160987?mt=12) | Description needed | Author info needed | Pricing info needed |
+| [Gludini](https://gludini.app) | Clipboard manager that pastes what you copied in the right format for each app and website (Pro) | [CoolSolve LLP](https://gludini.app) | Free clipboard history; Pro $9.99/year or $19.99 once. macOS 26 or later |
 | [iClip](https://www.iclipapp.com) | Description needed | Author info needed | Pricing info needed |
 | [iLove Quick Copy](https://apps.apple.com/us/app/ilove-quick-copy/id1146262203?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [ImagesBoard Lite](https://apps.apple.com/us/app/imagesboard-lite/id6560108721?mt=12) | Description needed | Author info needed | Pricing info needed |
