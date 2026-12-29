@@ -2538,6 +2538,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [MaxSnap](https://noteifyapp.com/maxsnap-mac-window-manager/) | Description needed | Author info needed | Pricing info needed |
 | [Mosaic](https://www.lightpillar.com/mosaic.html) | Description needed | Author info needed | Pricing info needed |
 | [Moves](https://mikkelmalmberg.com/moves) | Description needed | [Mikkel Malmberg](https://mikkelmalmberg.com/) | Pricing info needed |
+| [Qesture](https://qesture.com) | Trackpad gestures, a 2D grid of Spaces, a window switcher and smooth mouse scrolling | [Roman Nikolaev](https://qesture.com/press) | Paid, $9.99 once, 14-day free trial, macOS 26 or later on Apple silicon |
 | [Rectangle](https://rectangleapp.com) | Description needed | Author info needed | Pricing info needed |
 | [ShiftIt](https://github.com/fikovnik/ShiftIt) | Description needed | Author info needed | Pricing info needed |
 | [SizeUp](https://www.irradiatedsoftware.com/sizeup/) | Description needed | Author info needed | Pricing info needed |
