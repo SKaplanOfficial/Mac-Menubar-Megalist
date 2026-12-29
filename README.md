@@ -1957,6 +1957,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Menu Bar Spacing](https://sindresorhus.com/menu-bar-spacing) | Description needed | Author info needed | Pricing info needed |
 | [Menu Bar Splitter](https://github.com/jwhamilton99/menu-bar-splitter) | Description needed | Author info needed | Pricing info needed |
 | [Piksy](https://apps.apple.com/us/app/piksy/id6741357895?mt=12) | Description needed | Author info needed | Pricing info needed |
+| [PopLeap](https://popleap.app/) | Native Swift macOS toolkit with a menu bar organizer, smart screenshot capture & 60fps recording, clipboard history, drag-to-shake file shelf, Leader Key commands, window switcher, and smooth mouse scrolling | [Chao (LiteChao)](https://litechao.com/) | 14-day free trial, then $19.99 one-time lifetime license |
 | [SketchyBar](https://github.com/FelixKratz/SketchyBar) | Description needed | Author info needed | Pricing info needed |
 | [Spaced](https://sindresorhus.com/spaced) | Description needed | Author info needed | Pricing info needed |
 | [Vanilla](https://matthewpalmer.net/vanilla/) | Description needed | Author info needed | Pricing info needed |
