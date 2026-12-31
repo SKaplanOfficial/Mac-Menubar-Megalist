@@ -1569,7 +1569,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [Pastel](https://apps.apple.com/us/app/pastel/id413897608) | Description needed | Author info needed | Pricing info needed |
 | [Picking Glass Lite](https://apps.apple.com/us/app/picking-glass-lite/id1251053248?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Pick Pick](https://apps.apple.com/us/app/pick-pick/id1179694481?mt=12) | Description needed | Author info needed | Pricing info needed |
-| [Pik](https://actnow.dev/pik) | Picks any pixel on screen, keeps palettes in the menu bar and copies colors in 28 code formats; also checks contrast | [ActNow](https://actnow.dev/) | 15-day free trial, then $2.99 one-time purchase |
+| [Pik](https://actnow.dev/pik) | Picks any pixel on screen, keeps palettes in the menu bar and copies colors in 28 code formats; also checks contrast | [ActNow](https://actnow.dev/) | 15-day free trial, then $3.99 one-time purchase |
 | [Pikka](https://apps.apple.com/us/app/color-picker-pikka/id1195076754?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Pixel Picker](https://github.com/acheronfail/pixel-picker) | Description needed | Author info needed | Pricing info needed |
 | [Pixeur - Screen Color Picker](https://apps.apple.com/us/app/pixeur-screen-color-picker/id1507890049) | Description needed | Author info needed | Pricing info needed |
