@@ -1175,6 +1175,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [DownTime](https://github.com/JonahU/DownTime) | Description needed | Author info needed | Pricing info needed |
 | [Dusty](https://github.com/yagcioglutoprak/dusty) | Free alternative to CleanMyMac that lives in your menu bar | [Toprak Yağcıoğlu](https://toprak.sh/) | Free, open source (MIT License) |
 | [Easy Ethernet Icon](https://github.com/felixblome/easy-ethernet-icon) | Description needed | [Felix Blome](https://github.com/felixblome) | Pricing info needed |
+| [Ember](https://github.com/Yvsleyen00941/Ember) | Shows which app is making your Mac hot or filling its memory, with a short glow on that app's window | [Yorben Vander Sleyen](https://yorben.me/) | Free, open source (MIT License) |
 | [Empty Storage](https://apps.apple.com/us/app/empty-storage/id6446431862?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Energiza](https://apps.apple.com/us/app/energiza/id1643751440?mt=12) | Description needed | Author info needed | Pricing info needed |
 | [Ethernet Menu](https://apps.apple.com/us/app/ethernet-menu/id1549412235?mt=12) | Description needed | Author info needed | Pricing info needed |
