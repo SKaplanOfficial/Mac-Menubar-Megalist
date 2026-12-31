@@ -2012,6 +2012,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | --- | --- | --- | --- |
 | [BridgeBlock](https://gitlab.com/andrew_vanderbilt/bridgeblock) | Description needed | Author info needed | Pricing info needed |
 | [Enpass](https://www.enpass.io) | Description needed | Author info needed | Pricing info needed |
+| [Kage](https://gitlab.com/YKupriyanov/Kage) | Blocks ads, trackers, phishing and malware domains for the whole Mac and encrypts DNS | [Yaroslav Kupriyanov](https://gitlab.com/YKupriyanov) | Free, open source (GPLv3) |
 | [Lockpaw](https://github.com/sorkila/lockpaw) | Lock your Mac without putting it to sleep | [Erik Nielsen](https://sorkila.com/) | Free, open source (MIT License) |
 | [OneTimeCopy](https://github.com/adama11/OneTimeCopy) | Description needed | Author info needed | Pricing info needed |
 | [Security Growler](https://github.com/pirate/security-growler) | Description needed | Author info needed | Pricing info needed |
