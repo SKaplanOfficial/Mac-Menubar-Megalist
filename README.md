@@ -2191,6 +2191,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 | [InsomniaX](https://insomniax.en.softonic.com/mac) | Description needed | Author info needed | Pricing info needed |
 | [Jiggler](http://www.sticksoftware.com/software/Jiggler.html) | Description needed | Author info needed | Pricing info needed |
 | [KeepingYouAwake](https://keepingyouawake.app) | Description needed | Author info needed | Pricing info needed |
+| [Livermore](https://www.livermore.app) | Keep your MacBook awake with the lid closed and stop automatically on low battery | [Livermore](https://www.livermore.app) | $9.99 one-time, 7-day trial |
 | [McAwake](https://github.com/taufiqxr/McAwake) | Keep your Mac awake even with the lid closed, no external display needed | [taufiqxr](https://github.com/taufiqxr) | Free, open source |
 | [NeSleep](https://vishalroygeek.gumroad.com/l/nesleep) | Description needed | Author info needed | Pricing info needed |
 | [NoSleep](https://github.com/integralpro/nosleep) | Description needed | Author info needed | Pricing info needed |
