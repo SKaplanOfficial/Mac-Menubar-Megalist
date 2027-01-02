@@ -1965,6 +1965,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 
 | Name | Description | Creator | Notes |
 | --- | --- | --- | --- |
+| [FineDot](https://finedot.app/) | Native Apple Silicon Mac-to-Mac remote desktop with menu bar host controls, 4:2:2 10-bit text clarity, and up to 120 Hz scrolling | [NETINNOVATE LTD](https://finedot.app/) | Paid (one-time $24/$59, 14 active-day free trial, free hosts) |
 | [Holeberry](https://github.com/pedrovieira/Holeberry) | Monitor and control your Pi-hole instances from the menu bar | [Pedro Vieira](https://pedrovieira.me/) | Free, open source |
 | [IPInfo](https://github.com/bentettmar/ipinfo) | Description needed | Author info needed | Pricing info needed |
 | [IPMenu](https://github.com/disrvptor/IPMenu) | Description needed | Author info needed | Pricing info needed |
